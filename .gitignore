@@ -1,0 +1,43 @@
+# ── Compilación y ejecutables (PyInstaller) ──
+build/
+dist/
+*.exe
+*.pkg
+*.toc
+
+# ── Caché y bytecode de Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# ── Entornos virtuales ──
+.venv/
+venv/
+env/
+
+# ── Base de datos local y datos privados ──
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+imagenes/
+
+# ── Respaldos, reportes y exportaciones generadas ──
+*.zip
+Comprobante_*.pdf
+Rechazados_*.txt
+*.pdf
+
+# ── Accesos directos locales (rutas de cada PC) ──
+*.lnk
+
+# ── Editor y archivos temporales del sistema ──
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.bak
